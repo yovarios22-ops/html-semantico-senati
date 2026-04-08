@@ -1,52 +1,118 @@
-<!-- Yovani -->
-<!-- etiquetas con cierre-->
-<link rel="stylesheet" href=""> <!-- Agregar archivos externos-->
-<img src="" alt=""><!--insertar una imagen -->
-<br><!--salto de linea-->
-<input type="text"> <!-- sirve para crear un formulario-->
-<hr> <!-- agrega una linea-->
+<!-- YOVANI-->
+<!-- HTML SEMANTICO-->
+ <!-- orden de una pagina web-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mi primera pagina web 😉😊</title>
+    </head>
+    <body>
+        <header>
+            <h1>Mi sitio Web</h1>
+            <p>Contrariamente a la creencia popular, Lorem Ipsum no es simplemente texto aleatorio. 
+                Tiene sus raíces en una obra de la literatura latina clásica del año 45 a. C.
+                , lo que la hace tener más de 2000 años de antigüedad. Richard McClintock</p>
+            <nav>
+                <ul>
+                    <li> <a href="#inicio">Inicio</a></li>
+                    <li> <a href="#servicios">Servicios</a></li>
+                    <li> <a href="#acerca">A cerca de mi</a></li>
+                    <li> <a href="#contactos">Contactos</a></li>
+                    <li><a href="https://www.senati.edu.pe/" target="_blank">Senati</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section id="Inicio"> 
+                <h1>Bienvenido</h1>
+                <p> Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                     Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
+                      when an unknown printer took a galley of type and scrambled it to make a type 
+                      specimen book. It has survived not only five centuries, but also the leap into
+                       electronic typesetting, remaining essentially unchanged. It was popularised in 
+                       the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, 
+                       and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
 
-<!--etiquetas sin cierre-->
-<h1> titulo Principal</h1>
-<h2>Sub Titulo</h2>
-<h3></h3>
-<h4></h4>
-<h5></h5>
-<h6></h6>
-<p> Aqui va el parrafo</p> <!-- Agregar bloques de texto-->
-<div> </div> <!-- agrupar otras etiquetas-->
-<span> </span> <!-- Agrega un texto sin hacer un salto de linea-->
+                    </p>
+            </section>
+            <section id="Servicios">
+                <h1>Nuestros Servicios</h1>
+                <p> Contrariamente a la creencia popular, Lorem Ipsum no es simplemente texto aleatorio. Tiene sus raíces en una obra de la literatura latina clásica del año 45 a. C. , lo que la hace tener más de 2000 años de antigüedad. Richard McClintock</p>
+                
 
-<nav> </nav> <!--Menu de navegacion -->
-<aside></aside>
-<button></button><!--agrega botones -->
-<body></body> <!-- Cuerpo de la pagina web-->
-<header></header> <!-- Cabecera-->
-<main> </main> <!-- Etiqueta principal-->
-<footer></footer> <!--Pie de pagina -->
+            <article>
+                <h3>Desarrollo de paginas Web</h3>
+                <p>Contrariamente a la creencia popular, Lorem Ipsum no es simplemente texto aleatorio. </p>
+                <figure>
+                    <img
+                        src="https://www.arpynet.com/wp-content/uploads/2018/07/desarrollo-web-ciencia-activa.png" 
+                        alt="se muestra una imagen en diferentes dispositivos" 
+                        height="250"
+                        width="399" 
+                        >
+                    <figcaption> Desarrollo de paginas webs</figcaption>
+                </figure>
 
-<a href="https:......"></a> <!-- enlaza aotra pagina -->
+            </article>
 
-<ul><!-- listas desordenadas-->
-    <li></li>
-</ul>
+            <article>
+                <h3>Desarrollo de aplicaciones moviles</h3>
+                <p>Contrariamente a la creencia popular, Lorem Ipsum no es simplemente texto aleatorio.</p>
+                <figure>
+                    <img 
+                        src="https://teclab.edu.ar/wp-content/uploads/2024/03/programacion-movil-.png" 
+                        alt="se muestrauna imagen con diferentesfunciones"
+                        height="250"
+                        width="399"
+                        > 
 
-<strong></strong> <!-- paraa poner en negrita-->
-<section></section><!-- dividir-->
+                    <figcaption>Desarrrollo de aplicaciones moviles</figcaption>
+                </figure>
 
-<form action=""></form> <!-- crear formularios-->
-<label for=""></label> <!-- poner un nombre -->
+            </article>
 
-<script></script> <!-- iinsertar codigo javascript-->
+            </section>
+            <section id="acerca">
+                <h1>Acerca de mi</h1>
+                <article>
+                    <h3>YOVANI</h3>
+                    <p>Soy un programador con 2 años de experiencia...<a href=""> Ver mas </a></p> 
+                </article>
 
-<table></table> <!-- crea tablas-->
+            </section>
+            <footer id="Contactos">
+                <h1>Contactos</h1>
+                <section>
+                    <h3>Contactos</h3>
+                    <address>
+                        Email: <a href="mailto:Yovarios@gmail.pe">Yovarios@gmail.pe</a>
+                        Celular: <a href="tel:+51 954678904 ">+51 954678904</a>
+                    </address>
+                </section>
 
-<head></head> <!-- etiqueta principal cabeza-->
-<title></title> <!-- insertar titulo a la pagina web-->
+                <section>
+                    <h3>Redes Sociales</h3>
+                    <nav>
+                        <ul>
+                            <li><a href="">Facebook</a></li>
+                            <li><a href="">Whatsapp</a></li>
+                            <li><a href="">X</a></li>
+                            <li><a href="https://github.com/yovarios22-ops?tab=repositories" target="_blank">GitHub</a></li>
+                        </ul>
+                    </nav>
+                </section>
+                               
+                
+                <p>&copy; 2026 Mi sitio Web. Todos los derechos reservados</p>
 
-<style></style> <!-- insrtar estilos css-->
+            </section>
 
-<ol> <!-- insertar listas ordenadas -->
-    <li></li>
-</ol> <!-- -->
-<meta><!-- Agregar informacion al navegador -->
+            </footer>
+            
+        </main>
+
+    </body>
+</html>
+
